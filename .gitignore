@@ -1,0 +1,81 @@
+# ---------------------------------------------------------------
+# Nightmile .gitignore
+# Purpose: keep secrets and personal data out of the public repo.
+# Real activity data, GPS tracks, and credentials must never be
+# committed. Synthetic sample data lives in sample-data/ only.
+# ---------------------------------------------------------------
+
+# --- Secrets and local configuration ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+compose.override.yml
+docker-compose.override.yml
+local_settings.py
+
+# --- API token caches (Garmin and Strava tokens) ---
+.tokens/
+token-cache/
+*.token
+
+# --- Personal training data and exports ---
+*.fit
+*.gpx
+*.tcx
+*.kml
+*.xlsx
+*.xls
+*.csv
+*.zip
+imports/
+exports/
+data/
+
+# Synthetic sample data is allowed (keep this after the patterns above)
+!sample-data/
+!sample-data/**
+
+# --- Database dumps and local databases ---
+*.dump
+*.sql
+*.sql.gz
+*.sqlite3
+db.sqlite3
+pgdata/
+postgres-data/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# --- Django ---
+staticfiles/
+media/
+*.log
+
+# --- Node and front end ---
+node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/coverage/
+*.tsbuildinfo
+npm-debug.log*
+
+# --- Editors and operating systems ---
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
