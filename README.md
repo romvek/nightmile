@@ -82,6 +82,12 @@ Nightmile is self-hosted, so your training data stays on your own hardware. This
 
 Not available yet. Installation and setup instructions will appear here once the first milestone ships.
 
+## How this project is built
+
+I'm building Nightmile with help from Claude, Anthropic's AI assistant. I use it to brainstorm, to research third-party APIs, and to draft documentation, including the planning documents in this repository, which I review and edit. Any code written with AI assistance goes through the same review and testing as everything else, and I'm responsible for what gets merged.
+
+AI can be wrong, so claims about Strava, Garmin, and other services are checked against official documentation and real responses before the project relies on them.
+
 ## Contributing
 
 Contributions and ideas are welcome once the foundations are in place. Until then, feel free to open an issue with feedback on the plan. A `CONTRIBUTING.md` will follow in a later milestone.

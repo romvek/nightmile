@@ -241,6 +241,7 @@ The spike (M6) can start at any point after M1 and should finish before M7 begin
 - **Labels:** `type: feature | chore | docs | bug | spike` and `area: ingestion | schema | api | frontend | planner | infra`.
 - **Board fields:** Status, Priority, Size, and Iteration.
 - **Cadence:** a short weekly planning pass and a written retrospective at the end of each milestone, saved in `docs/phases/`.
+- **AI assistance:** Claude is used for brainstorming, research, and drafting. Claims about third-party services are verified against official documentation or real responses, and AI-assisted code goes through the same review and tests as any other change.
 
 ## 12. Decision log
 
