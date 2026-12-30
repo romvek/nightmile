@@ -52,6 +52,17 @@ The source of data only Garmin has, planned for v0.2 and later: sleep, HRV, stre
 
 Some Garmin metrics are not exposed by the Personal API, including training status, training readiness, recovery time, and race predictions. Nightmile will not promise them. Where it offers its own estimates (for example a readiness score built from HRV, sleep, and stress), they will be clearly labeled as Nightmile's calculation, not Garmin's. Coverage is based on Garmin's documentation and community reports and is still being verified against real responses. See the planning document.
 
+## Repository layout
+
+| Folder | Purpose |
+|---|---|
+| [`backend/`](backend/README.md) | Django API and sync worker |
+| [`frontend/`](frontend/README.md) | React and TypeScript web app |
+| [`deploy/`](deploy/README.md) | Docker Compose and deployment notes |
+| [`docs/`](docs/phases/00-planning.md) | Planning documents and phase write-ups |
+
+These folders are placeholders for now. They fill in as the milestones are completed.
+
 ## Planned architecture
 
 ```mermaid
