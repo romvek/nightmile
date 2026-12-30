@@ -1,0 +1,37 @@
+name: Feature
+description: A new capability or improvement
+title: "[Feature]: "
+labels: ["type: feature"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Describe one change that can be finished in a session or two. If it is bigger than that, split it into smaller issues.
+  - type: textarea
+    id: goal
+    attributes:
+      label: Goal
+      description: What should be possible when this is done, and why does it matter?
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: A checklist of things that must be true when this is done.
+      value: |
+        - [ ] 
+        - [ ] 
+    validations:
+      required: true
+  - type: textarea
+    id: depends
+    attributes:
+      label: Depends on
+      description: Other issues that must be finished first (optional).
+      placeholder: "#12"
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      description: Links, ideas, or anything else useful (optional).
