@@ -1,0 +1,43 @@
+name: Spike
+description: A time-boxed investigation that answers a question before building
+title: "[Spike]: "
+labels: ["type: spike"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        A spike answers one question and ends with a written finding. Code written during a spike is disposable.
+  - type: textarea
+    id: question
+    attributes:
+      label: Question
+      description: What do we need to find out? Phrase it as a single question.
+    validations:
+      required: true
+  - type: dropdown
+    id: timebox
+    attributes:
+      label: Time box
+      description: The most time this is allowed to take.
+      options:
+        - 1 hour
+        - 2 hours
+        - Half a day
+        - 1 day
+    validations:
+      required: true
+  - type: textarea
+    id: approach
+    attributes:
+      label: Approach
+      description: How will you find the answer?
+  - type: textarea
+    id: output
+    attributes:
+      label: Expected output
+      value: |
+        - [ ] Findings written up in docs/phases/
+        - [ ] Decision log updated, if a decision was made
+        - [ ] Follow-up issues created
+    validations:
+      required: true
