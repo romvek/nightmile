@@ -267,17 +267,16 @@ The spike (M6) can start at any point after M1 and should finish before M7 begin
 | Vite and TypeScript for front end tooling | Proposed | |
 | Do not promise training status, readiness, recovery time, or race predictions from Garmin | Proposed | Not exposed by the Personal API |
 | Optional Nightmile-computed readiness and load, clearly labeled as estimates | Proposed | Built from inputs the API does expose |
-| API layer: Django Ninja or Django REST Framework | Open | Ninja generates an OpenAPI schema usable for TypeScript types; decide in M1 and check maintenance status |
+| API layer: Django Ninja | Accepted | Chosen after a spike comparing it with Django REST Framework. Both met the needs (session login, CSRF, validation, typed schema). Ninja has a built-in OpenAPI schema, separate input and output types, and fewer dependencies. Trade-off: each endpoint is written by hand, where DRF viewsets give full CRUD for free. Findings are in my private notes |
 | Front end component and chart libraries | Open | Decide in M1 |
 
 ## 13. Open questions
 
 1. Which of the medium-confidence rows in the coverage table hold up against real responses, and how far back does history go?
 2. Does the API offer an "updated since" filter or any documented rate limits? (Sleep completion is covered by `sleepWindowConfirmationType`; its terminal values still need confirming on a live account.)
-3. Django Ninja or Django REST Framework for the API layer?
-4. Should history before Strava be imported from a spreadsheet, or is Strava history enough?
-5. Which component library and chart library should the React app use?
-6. How should plan weeks handle different start days?
+3. Should history before Strava be imported from a spreadsheet, or is Strava history enough?
+4. Which component library and chart library should the React app use?
+5. How should plan weeks handle different start days?
 
 ## 14. Phase 0 exit checklist
 
