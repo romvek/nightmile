@@ -267,7 +267,7 @@ The spike (M6) can start at any point after M1 and should finish before M7 begin
 | Vite and TypeScript for front end tooling | Proposed | |
 | Do not promise training status, readiness, recovery time, or race predictions from Garmin | Proposed | Not exposed by the Personal API |
 | Optional Nightmile-computed readiness and load, clearly labeled as estimates | Proposed | Built from inputs the API does expose |
-| API layer: Django Ninja | Accepted | Chosen after a spike comparing it with Django REST Framework. Both met the needs (session login, CSRF, validation, typed schema). Ninja has a built-in OpenAPI schema, separate input and output types, and fewer dependencies. Trade-off: each endpoint is written by hand, where DRF viewsets give full CRUD for free. Findings are in my private notes |
+| API layer: Django Ninja | Accepted | Chosen after a spike comparing it with Django REST Framework. Both met the needs (session login, CSRF, validation, typed schema). Ninja has a built-in OpenAPI schema, separate input and output types, and fewer dependencies. Trade-off: Ninja needs an explicit function per endpoint, where DRF ViewSets generate standard CRUD from a serializer and queryset. Findings are in my private notes |
 | Front end component and chart libraries | Open | Decide in M1 |
 
 ## 13. Open questions
